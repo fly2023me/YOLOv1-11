@@ -10,3 +10,6 @@ include yolo v1; yolo v3; yolo v5; yolo v8; yolov11
 
 ## 预测效果
 ![预测效果](./output.png)
+
+## 参考
+- [owenliang/yolov1](https://github.com/owenliang/yolov1)
